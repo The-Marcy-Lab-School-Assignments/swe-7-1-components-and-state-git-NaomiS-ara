@@ -1,0 +1,75 @@
+.greeting {
+  transition: font-size 0.2s ease;
+  margin: 24px 0;
+}
+
+.size-buttons,
+.language-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.size-buttons button,
+.language-buttons button,
+.theme-toggle,
+.click-history button {
+  font-size: 15px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 2px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.size-buttons button:hover,
+.language-buttons button:hover,
+.theme-toggle:hover,
+.click-history button:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.language-buttons button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.theme-toggle {
+  display: block;
+  margin: 0 auto 24px;
+}
+
+.click-history {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  max-width: 320px;
+  margin-inline: auto;
+}
+
+.click-history h3 {
+  margin: 0 0 8px;
+}
+
+.click-history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.click-history li {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: var(--accent-bg);
+}
