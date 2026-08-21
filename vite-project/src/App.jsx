@@ -1,8 +1,6 @@
-import { useState } from 'react'
-
-import './App.css'
-
 import { useState } from 'react';
+
+import './App.css';
 import SizeButtons from './components/SizeButtons';
 import GreetingDisplay from './components/GreetingDisplay';
 import LanguageButtons from './components/LanguageButtons';
@@ -18,11 +16,6 @@ const TRANSLATIONS = {
   Japanese: 'おはようございます',
 };
 
-
-
-const LANGUAGES = ['English', 'Spanish', 'French', 'Portuguese', 'Haitian Creole', 'Japanese'];
-
-const GREETINGS = ['Good Morning', 'Buenos Días', 'Bonjour', 'Bom Dia', 'Bonjou', 'おはようございます'];
 export default function App() {
   const [language, setLanguage]     = useState('English');
   const [fontSize, setFontSize]     = useState(32);
@@ -50,7 +43,7 @@ export default function App() {
     <div style={appStyle}>
       <ThemeToggle isDarkMode={isDarkMode} onToggle={handleThemeToggle} />
       <SizeButtons onIncrease={handleIncrease} onDecrease={handleDecrease} />
-      <GreetingDisplay greeting={TRANSLATIONS[language]} fontSize={fontSize} />
+      <GreetingDisplay text={TRANSLATIONS[language]} fontSize={fontSize} />
       <LanguageButtons
         languages={Object.keys(TRANSLATIONS)}
         activeLanguage={language}
